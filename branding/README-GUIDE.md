@@ -1,7 +1,8 @@
 # README guide for PixelQubed projects
 
-For anyone, person or agent, writing or changing a plugin's `README.md` or user documentation. Art, colours and the
-generator are described in [README.md](README.md).
+For anyone, person or agent, writing or changing a plugin's `README.md` or user documentation. This guide and the
+generator are the approved standard for every PixelQubed plugin, including new ones. Art, colours and the generator are
+described in [README.md](README.md).
 
 ## Start here
 
@@ -79,7 +80,8 @@ changelog entries, tables of contents and navigation lines.
 ![OpenCode Wide Mode: let conversations, settings and dialogs use the screen you have.](…/branding/assets/opencode-wide-mode/banner.svg)
 ```
 
-The alt text is the full product name and the tagline, because the banner is the page title.
+The alt text is the full product name and the tagline, because the banner is the page title. The navigation cards'
+alt text comes with the generated block and names the plugin and what it is for.
 
 Four badges, in the order above, all `style=flat-square`. The npm badge takes the product accent, the version and
 licence badges `3B3350`, the support badge Ko-fi coral `FF5E5B`. No download, star, build or "made with" badges.
@@ -93,7 +95,9 @@ Say what the reader can do, in the words of the interface.
 
 ### Screenshots and demonstrations
 
-- Real captures from an isolated profile: no mock-ups, personal paths, accounts, keys or live data.
+- Real captures of the current interface from an isolated profile: no mock-ups, accounts, keys or live data.
+- No personal filesystem paths. Run the demonstration profile from a neutral folder such as `C:\Users\Public\…`, and
+  look at every capture before committing it.
 - Dark theme, 100 % scaling, the same window size across products. Crop to the part that matters.
 - Roughly 2:1 or wider, about 900 px wide, under 250 KB, so it does not fill the screen.
 - Do not make someone else's content the subject. Label demonstration values. Recapture when the interface changes.
@@ -107,13 +111,14 @@ Say what the reader can do, in the words of the interface.
 opencode plugin add @pixelqubed/opencode-wide-mode
 ```
 
-One command that can be pasted, in a `powershell` block. Before pinning a version, confirm it is on npm:
+One command that can be pasted, in a `powershell` block, **without a version number**, so that it installs the current
+published release. Follow it with what to do next (reload, where to open it) and one link to the other routes.
+
+Pinned commands belong in `docs/install.md`. Before writing one, confirm that version is on npm:
 
 ```powershell
 npm view @pixelqubed/opencode-wide-mode version
 ```
-
-Follow it with what to do next (reload, where to open it) and one link to the other routes.
 
 ### Compatibility, limits and security
 
@@ -181,6 +186,9 @@ Write plain Markdown. A README is read in three places with different rules.
 
 So: no HTML (comments are fine), no `<picture>` or `<details>`, no `width=`. Images carry their own size.
 
+Shared art is loaded from `raw.githubusercontent.com/PixelQubed/.github/main/branding/assets/`. Published READMEs keep
+those addresses, so a file there is never renamed, moved or deleted while a published version points at it.
+
 After a change, look at the page in GitHub light and dark, at a phone width and a desktop width. Report which of these
 you looked at. A local imitation of GitHub is not GitHub, and an unpublished README has not been seen on npm.
 
@@ -200,6 +208,9 @@ At each release, in the same change:
 - Check that any pinned version is the one being published.
 - Touch the README only if a headline feature, the install route or a limit changed. New detail goes in `docs/`.
 - Recapture screenshots that no longer match.
+- Look at the npm page once the version is published.
+
+Do not publish a package version only to update its README. npm picks the change up at the next scheduled release.
 
 Release notes start from [templates/RELEASE_NOTES.template.md](templates/RELEASE_NOTES.template.md).
 

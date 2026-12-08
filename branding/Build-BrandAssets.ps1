@@ -179,7 +179,8 @@ $(Get-Icon $product 0 0 44)
 
     # The README footer for this product: every other released product, as linked cards.
     $cards = $manifest.products | Where-Object { $_.slug -ne $slug -and $_.status -eq 'released' } | ForEach-Object {
-        "[![$($_.name): $($_.summary)]($($manifest.assetBase)/$($_.slug)/card.svg)]($($_.repository))"
+        $purpose = $_.summary.Substring(0, 1).ToLowerInvariant() + $_.summary.Substring(1)
+        "[![$($_.name) for OpenCode: $purpose]($($manifest.assetBase)/$($_.slug)/card.svg)]($($_.repository))"
     }
     Write-BrandFile "snippets/$slug.md" @"
 <!-- pixelqubed:more (generated from PixelQubed/.github branding/products.json; do not edit by hand) -->

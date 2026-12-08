@@ -2,8 +2,9 @@
 
 **Writing a README or user documentation? Read [README-GUIDE.md](README-GUIDE.md).** This page covers the art.
 
-**Status: proposed (2026-12-08), awaiting the owner's approval.** Extension Manager is the reference implementation.
-Do not apply it to another repository until the owner has approved it.
+**Approved by the owner on 2026-12-08.** This folder is the design standard for every PixelQubed plugin, present and
+future: a new plugin starts with an entry in the manifest and a README that follows the guide. Extension Manager is the
+reference implementation.
 
 ## Identity
 

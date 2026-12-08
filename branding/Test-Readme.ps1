@@ -82,6 +82,9 @@ if ($prose -match '<\/?[a-z][^>]*>') { $failures.Add("README.md : raw HTML ($($M
 
 $first = ($raw -split "`n")[0]
 if ($first -notlike "![[]*]($($manifest.assetBase)/$Product/banner.svg)") { $failures.Add("README.md : the first line must be the $Product banner") }
+elseif ($first -notmatch "^!\[[^\]]*$([regex]::Escape($entry.name))[^\]]*:") { $failures.Add("README.md : the banner's alt text must name $($entry.name) and say what it does") }
+if ($raw -match 'opencode plugin add @pixelqubed/[a-z-]+@') { $failures.Add('README.md : the install command must not pin a version') }
+if ($raw -match '[A-Za-z]:\\Users\\(?!Public\\|<)|/home/(?!<)') { $failures.Add("README.md : personal filesystem path $($Matches[0])") }
 
 $snippet = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "snippets/$Product.md")).Replace("`r`n", "`n").Trim()
 if (-not $raw.Contains($snippet)) { $failures.Add("README.md : the More from PixelQubed block differs from branding/snippets/$Product.md") }
