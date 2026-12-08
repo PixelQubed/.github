@@ -1,0 +1,61 @@
+{
+  "eyebrow": "PIXELQUBED · OPENCODE PLUGIN",
+  "assetBase": "https://raw.githubusercontent.com/PixelQubed/.github/main/branding/assets",
+  "colours": {
+    "surfaceTop": "#17141F",
+    "surfaceBottom": "#0F0D16",
+    "tile": "#201A2E",
+    "text": "#F4EFF8",
+    "muted": "#BEB5CC"
+  },
+  "products": [
+    {
+      "slug": "opencode-extension-manager",
+      "name": "Extension Manager",
+      "package": "@pixelqubed/opencode-extension-manager",
+      "repository": "https://github.com/PixelQubed/opencode-extension-manager",
+      "status": "released",
+      "accent": "#8E7CF0",
+      "tagline": "Find, install and configure plugins. Nothing changes until you confirm.",
+      "summary": "Find and manage plugins",
+      "glyph": "M10 6V5a2 2 0 1 1 4 0v1h4a1 1 0 0 1 1 1v4h-1a2 2 0 1 0 0 4h1v4a1 1 0 0 1-1 1h-4v-1a2 2 0 1 0-4 0v1H6a1 1 0 0 1-1-1v-4H4a2 2 0 1 1 0-4h1V7a1 1 0 0 1 1-1z",
+      "glyphOffset": [1.5, 0.5]
+    },
+    {
+      "slug": "opencode-wide-mode",
+      "name": "Wide Mode",
+      "package": "@pixelqubed/opencode-wide-mode",
+      "repository": "https://github.com/PixelQubed/opencode-wide-mode",
+      "status": "released",
+      "accent": "#2CC5B0",
+      "tagline": "Let conversations, settings and dialogs use the screen you have.",
+      "summary": "Use your whole screen width",
+      "glyph": "M3.5 5v14M20.5 5v14M7 12h10M10 9l-3 3 3 3M14 9l3 3-3 3",
+      "glyphOffset": [0, 0]
+    },
+    {
+      "slug": "opencode-status-bar",
+      "name": "Status Bar",
+      "package": "@pixelqubed/opencode-status-bar",
+      "repository": "https://github.com/PixelQubed/opencode-status-bar",
+      "status": "released",
+      "accent": "#E5A93F",
+      "tagline": "Plan allowances, context, branch and server state at a glance.",
+      "summary": "Allowances, context, branch",
+      "glyph": "M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM3 14.5h18M6.5 17.25h4M13.5 17.25h4",
+      "glyphOffset": [0, 0]
+    },
+    {
+      "slug": "opencode-configurator",
+      "name": "Configurator",
+      "package": "@pixelqubed/opencode-configurator",
+      "repository": "https://github.com/PixelQubed/opencode-configurator",
+      "status": "released",
+      "accent": "#46A8F0",
+      "tagline": "Every setting, where it comes from, and a diff before you save.",
+      "summary": "Every setting, with previews",
+      "glyph": "M4 7h9.5M18.5 7H20M13.5 7a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0M4 17h1.5M10.5 17H20M5.5 17a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0",
+      "glyphOffset": [0, 0]
+    }
+  ]
+}

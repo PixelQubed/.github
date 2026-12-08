@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="Status Bar">
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17141F"/><stop offset="1" stop-color="#0F0D16"/></linearGradient>
+<radialGradient id="tile" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#E5A93F" stop-opacity="0.26"/><stop offset="1" stop-color="#E5A93F" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="44" height="44" rx="10.6" fill="#201A2E"/>
+<rect x="0" y="0" width="44" height="44" rx="10.6" fill="url(#tile)"/>
+<rect x="0.5" y="0.5" width="43" height="43" rx="10.1" fill="none" stroke="#E5A93F" stroke-opacity="0.32"/>
+<g transform="translate(8.8 8.8) scale(1.1) translate(0 0)" fill="none" stroke="#E5A93F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM3 14.5h18M6.5 17.25h4M13.5 17.25h4"/></g>
+</svg>
