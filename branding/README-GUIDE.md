@@ -102,6 +102,8 @@ Say what the reader can do, in the words of the interface.
 - Roughly 2:1 or wider, about 900 px wide, under 250 KB, so it does not fill the screen.
 - Do not make someone else's content the subject. Label demonstration values. Recapture when the interface changes.
 - Put further captures and walkthroughs in `docs/`.
+- Show wide captures at full width, one under another. In a two-column table GitHub shrinks them until they cannot be
+  read.
 - A video is optional, under 30 seconds and clear without sound. GitHub plays only uploaded attachments inline, so keep
   a still beside it.
 
